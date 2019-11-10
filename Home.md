@@ -6,3 +6,4 @@ This project was built using STM32F0DISCOVERY kit. The features of the project a
 * showing current humidity in the room
 * battery backup in the case of lack of power
 
+
