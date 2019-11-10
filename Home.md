@@ -1,4 +1,5 @@
 Welcome to the time-radar wiki!
+
 This project was built using STM32F0DISCOVERY kit. The features of the project are:
 * displaying date and time
 * showing current temperature in the room
