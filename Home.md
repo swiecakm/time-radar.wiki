@@ -7,3 +7,4 @@ This project was built using STM32F0DISCOVERY kit. The features of the project a
 * battery backup in the case of lack of power
 
 
+
