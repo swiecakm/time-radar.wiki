@@ -12,7 +12,7 @@ The HD44780 LCD driver has been implemented from scratch. You can find the code 
 
 For measure of the temperature and humidity AM2302 sensor is used. You can find the code in the _Src\AM2302.c_ location.
 
-Time and date is read from the external rtc clock (DS1307). The cheap module dedicated to arduino is used. The module contains also battery backup which is convenient in this case. There is no 32,768 kHz crystal oscillator installed on STM32F0DISCOVERY board so this was alternative for soldering the oscillator on the board. You can find the code for handling the communication with module in the _Src\rtc.c_ location.
+Time and date is read from the external rtc clock (DS1307). The cheap module dedicated to arduino is used. The module contains also battery backup which is convenient in this case. There is no 32,768 kHz crystal oscillator installed on STM32F0DISCOVERY board so this was an alternative for soldering the oscillator on the board. You can find the code for handling the communication with module in the _Src\rtc.c_ location.
 
 
 
