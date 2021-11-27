@@ -1,4 +1,4 @@
-Welcome to the time-radar wiki!
+# Welcome to the time-radar wiki!
 
 This project was built using STM32F0DISCOVERY kit. The main features of the project are:
 * displaying date and time
